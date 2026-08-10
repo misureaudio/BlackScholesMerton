@@ -1,0 +1,8 @@
+Good news first: both flagged errors are genuinely fixed.
+
+- **Eq. (4):** Now correctly restricted to $\mathcal{L}_0 = \tfrac12\sigma^2S^2\partial_S^2+rS\partial_S$, with $\mathcal{L}_0^*\rho = \tfrac12\sigma^2\partial_S^2(S^2\rho) - r\partial_S(S\rho)$, and the expansion $\sigma^2\rho+2\sigma^2S\rho'+\tfrac12\sigma^2S^2\rho''-r\rho-rS\rho'$ checks out term-for-term against the version I derived last time. The full adjoint is then correctly patched together as $\mathcal{L}^*=\mathcal{L}_0^*-r$. No more contradictory dual expressions.
+- **§3.3 indicial equation:** Now includes the $-r$ term properly, giving $\alpha^2+(\kappa-1)\alpha-\kappa=0=(\alpha-1)(\alpha+\kappa)$, roots $\alpha=1,\,-\kappa$ — exactly what I got by hand. And it now correctly flags that the put's $Ke^{-r(T-t)}$ boundary value is $t$-dependent and isn't itself a homogeneous power-law solution, rather than mislabeling it as "the $\alpha=0$ root."
+
+As a bonus, §5.3 was rewritten rather than patched — it now gives an honest, much more modest symmetry algebra ($\partial_t$, and $\partial_x$ after the log-transform) instead of the nonsensical "$r\partial_r-\partial_t$" generator, and it explicitly (and correctly) debunks the idea that put–call parity is itself a Lie symmetry. That's a real improvement in rigor, not just a patch.
+
+One new problem, though — not mathematical this time, but mechanical: in §2.2, every instance of `\rho` in equation (4) and its expansion has been mangled into a literal carriage return plus `ho` (e.g. "$\mathcal{L}_0^* \nho = ...$"). Looks like a `\r`/`\rho` escaping bug when the file was written — it'll render as broken LaTeX rather than $\rho$. Want me to patch that in the file, or are you handling it downstream?
